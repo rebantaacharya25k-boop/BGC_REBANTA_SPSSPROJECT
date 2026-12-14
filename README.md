@@ -15,7 +15,7 @@ Educational institutions often identify struggling students only after final exa
 ## Repository Structure
 
 ```text
-bgc_anunoyroy_spssproject/
+BGC_REBANTA_SPSSPROJECT/
 ├── data/
 │   ├── students.xlsx                              # Student demographics & target label (610 rows)
 │   ├── sem1_scores.csv                            # Semester 1 attendance, marks & assignments (600 rows)
@@ -94,5 +94,5 @@ Three chained **Derive** nodes create domain-specific features:
 
 ## Author
 
-* **Anunoy Roy** — BBA General, Bhawanipur Global Campus
-* **Repository:** [github.com/samaeldiaz/bgc_anunoyroy_spssproject](https://github.com/samaeldiaz/bgc_anunoyroy_spssproject)
+* **Rebanta Acharya** — BBA General, Bhawanipur Global Campus
+* **Repository:** https://github.com/rebantaacharya25k-boop/BGC_REBANTA_SPSSPROJECT/
